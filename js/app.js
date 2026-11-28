@@ -248,13 +248,16 @@
     const selected = studyUi.choice;
     const isCorrect = selected !== null && selected === question.answerIndex;
     const tone = selected === null ? "neutral" : (isCorrect ? "good" : "bad");
-    const head = selected === null
-      ? `${icon("info")}<span>正確答案</span>`
+    const directAnswer = selected === null;
+    const head = directAnswer
+      ? `${icon("info")}<span><strong>正確答案：</strong>${escapeHtml(questionOption(question, question.answerIndex))}</span>`
       : isCorrect
         ? `${icon("check")}<span>答對了</span>`
         : `${icon("x")}<span>這題答錯了</span>`;
     const selectedText = selected === null ? "" : `
       <p class="answer-choice"><strong>你的選擇：</strong>${escapeHtml(questionOption(question, selected))}</p>`;
+    const correctText = directAnswer ? "" : `
+      <p class="answer-choice"><strong>正確答案：</strong>${escapeHtml(questionOption(question, question.answerIndex))}</p>`;
     const source = question.reference
       ? `<p class="source-note"><b>PDF 條文依據</b>${escapeHtml(question.reference)}</p>`
       : question.explanation
@@ -264,7 +267,7 @@
     return `
       <div class="answer-panel ${tone}" tabindex="-1" aria-live="polite" id="studyAnswer">
         <p class="answer-head">${head}</p>
-        <p class="answer-choice"><strong>正確答案：</strong>${escapeHtml(questionOption(question, question.answerIndex))}</p>
+        ${correctText}
         ${selectedText}
         ${source}
       </div>`;
@@ -473,6 +476,7 @@
           title: question.chapter,
           headingId: "study-title",
           actions: `
+            <button class="icon-button" type="button" data-action="open-search" aria-label="搜尋題目">${icon("search")}</button>
             <button class="icon-button" type="button" data-action="study-reveal" aria-label="${revealLabel}" title="${revealLabel}">${icon(studyUi.revealed ? "eye-off" : "eye")}</button>
             <button class="icon-button favorite-button ${isFavorite ? "is-active" : ""}" type="button" data-action="study-favorite" aria-label="${favoriteLabel}" aria-pressed="${isFavorite}">${icon("star")}</button>`
         })}
@@ -488,7 +492,7 @@
           <div class="question-meta">
             <span class="question-number">總第 ${question.globalNo} 題</span>
             <span class="pill">${escapeHtml(question.chapter)} · 本章第 ${question.sourceNo} 題</span>
-            <span class="pill">單選題</span>
+            <span class="pill question-type">單選題</span>
             ${mastery === "mastered" ? `<span class="pill accent">${icon("check")}已掌握</span>` : ""}
             ${mastery === "unfamiliar" ? `<span class="pill gold">還不熟</span>` : ""}
           </div>
@@ -1386,6 +1390,7 @@
 
   function renderCurrent() {
     $("#bootScreen").hidden = true;
+    document.body.dataset.view = currentView;
     $$(".view").forEach((section) => {
       section.hidden = section.id !== `view-${currentView}`;
     });

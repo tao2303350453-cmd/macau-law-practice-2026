@@ -1,4 +1,4 @@
-const CACHE_NAME = "macau-law-practice-v2";
+const CACHE_NAME = "macau-law-practice-v3";
 const INDEX_URL = new URL("./index.html", self.location).href;
 const APP_SHELL = [
   "./",
