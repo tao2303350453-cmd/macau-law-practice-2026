@@ -1,0 +1,10 @@
+{
+  "name": "macau-law-practice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "手機優先的澳門法例選擇題練習網站",
+  "scripts": {
+    "check": "node scripts/validate-data.mjs && node --check js/store.js && node --check js/app.js && node --check sw.js",
+    "serve": "python -m http.server 8080"
+  }
+}

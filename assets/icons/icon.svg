@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="70" y1="40" x2="440" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1b7160"/>
+      <stop offset="1" stop-color="#0c3f36"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="177" fill="none" stroke="#d8b97c" stroke-opacity=".62" stroke-width="2"/>
+  <circle cx="256" cy="256" r="158" fill="none" stroke="#eff2e7" stroke-opacity=".14" stroke-width="1"/>
+  <path d="M150 383h212" stroke="#d8b97c" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  <text x="256" y="342" text-anchor="middle" font-family="'Songti SC','Songti TC','Noto Serif CJK TC','SimSun',serif" font-size="252" font-weight="700" fill="#fbf3e2">法</text>
+  <circle cx="256" cy="397" r="4" fill="#d8b97c"/>
+</svg>

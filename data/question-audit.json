@@ -1,0 +1,98 @@
+{
+  "totalQuestions": 604,
+  "answerCoverage": "604/604",
+  "optionCoverage": "604/604",
+  "referenceCoverage": "601/604",
+  "proseExplanationCoverage": "3/604",
+  "independentAnswerCrossCheck": "604/604 matched",
+  "answerConflicts": 0,
+  "unclearOrMissing": [],
+  "answerDistribution": {
+    "A": 131,
+    "B": 146,
+    "C": 155,
+    "D": 172
+  },
+  "chapters": [
+    {
+      "id": "constitution",
+      "shortTitle": "憲法",
+      "law": "中華人民共和國憲法",
+      "count": 60,
+      "startGlobalNo": 1,
+      "endGlobalNo": 60
+    },
+    {
+      "id": "basic-law",
+      "shortTitle": "基本法",
+      "law": "中華人民共和國澳門特別行政區基本法",
+      "count": 199,
+      "startGlobalNo": 61,
+      "endGlobalNo": 259
+    },
+    {
+      "id": "national-security",
+      "shortTitle": "維護國家安全法",
+      "law": "第 2/2009 號法律《維護國家安全法》",
+      "count": 25,
+      "startGlobalNo": 260,
+      "endGlobalNo": 284
+    },
+    {
+      "id": "gov-organic",
+      "shortTitle": "政府組織綱要法",
+      "law": "第 2/1999 號法律《政府組織綱要法》",
+      "count": 24,
+      "startGlobalNo": 285,
+      "endGlobalNo": 308
+    },
+    {
+      "id": "gov-departments",
+      "shortTitle": "政府部門及實體",
+      "law": "第 6/1999 號行政法規《政府部門及實體的組織、職權與運作》",
+      "count": 10,
+      "startGlobalNo": 309,
+      "endGlobalNo": 318
+    },
+    {
+      "id": "admin-procedure",
+      "shortTitle": "行政程序法典",
+      "law": "十月十一日第 57/99/M 號法令核准的《行政程序法典》",
+      "count": 47,
+      "startGlobalNo": 319,
+      "endGlobalNo": 365
+    },
+    {
+      "id": "public-admin",
+      "shortTitle": "公共行政工作人員通則",
+      "law": "《澳門公共行政工作人員通則》",
+      "count": 150,
+      "startGlobalNo": 366,
+      "endGlobalNo": 515
+    },
+    {
+      "id": "career",
+      "shortTitle": "公務人員職程制度",
+      "law": "第 14/2009 號法律《公務人員職程制度》",
+      "count": 32,
+      "startGlobalNo": 516,
+      "endGlobalNo": 547
+    },
+    {
+      "id": "contract",
+      "shortTitle": "公共部門勞動合同制度",
+      "law": "第 12/2015 號法律《公共部門勞動合同制度》",
+      "count": 25,
+      "startGlobalNo": 548,
+      "endGlobalNo": 572
+    },
+    {
+      "id": "performance",
+      "shortTitle": "工作表現評核制度",
+      "law": "第 31/2004 號行政法規《公共行政工作人員的工作表現評核一般制度》",
+      "count": 32,
+      "startGlobalNo": 573,
+      "endGlobalNo": 604
+    }
+  ]
+}
