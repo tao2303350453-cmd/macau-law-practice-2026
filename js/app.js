@@ -473,6 +473,7 @@
           title: question.chapter,
           headingId: "study-title",
           actions: `
+            <button class="icon-button" type="button" data-action="study-reveal" aria-label="${revealLabel}" title="${revealLabel}">${icon(studyUi.revealed ? "eye-off" : "eye")}</button>
             <button class="icon-button favorite-button ${isFavorite ? "is-active" : ""}" type="button" data-action="study-favorite" aria-label="${favoriteLabel}" aria-pressed="${isFavorite}">${icon("star")}</button>`
         })}
         <div class="study-toolbar">
@@ -495,11 +496,12 @@
           <div class="options" role="radiogroup" aria-labelledby="study-question-title">
             ${question.options.map((option, optionIndex) => studyOptionHtml(question, option, optionIndex)).join("")}
           </div>
-          <div class="study-primary-action">
-            <button class="btn ${studyUi.revealed ? "btn-secondary" : "btn-primary"} btn-block" type="button" data-action="study-reveal">
-              ${studyUi.revealed ? icon("x") : icon("check")} ${revealLabel}
-            </button>
-          </div>
+          ${!studyUi.revealed ? `
+            <div class="study-primary-action">
+              <button class="btn btn-primary btn-block" type="button" data-action="study-reveal">
+                ${icon("eye")} 顯示答案
+              </button>
+            </div>` : ""}
           ${answerHtml}
           <div class="mark-row" aria-label="標記這題的掌握程度">
             <button class="mark-button unfamiliar ${mastery === "unfamiliar" ? "is-active" : ""}" type="button" data-action="study-mastery" data-value="unfamiliar" aria-pressed="${mastery === "unfamiliar"}">
